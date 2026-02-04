@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:crafting_shapedless",
+    "category": "misc",
+    "ingredients": [
+        {
+            "item": "mymod:my_block_def"
+        }
+    ],
+    "result": {
+        "id": "mymod:my_item_def",
+        "count": 9
+    }
+}

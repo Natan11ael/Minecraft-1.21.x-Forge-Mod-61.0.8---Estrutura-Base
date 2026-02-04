@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:blasting",
+    "category": "misc",
+    "cookingtime": 100,
+    "experience": 0.1,
+    "group": "my_item_def",
+    "ingredient": {
+        "item": "mymod:my_item_def"
+    },
+    "result": {
+        "id": "mymod:my_block_def"
+    }
+}

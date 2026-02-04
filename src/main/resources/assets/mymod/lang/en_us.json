@@ -1,0 +1,13 @@
+{
+    "tab.mymod.my_items_tab": "My Items Tab",
+    "tab.mymod.my_blocks_tab": "My Blocks Tab",
+
+    "item.mymod.my_item": "My Item",
+    "item.mymod.my_item_def": "My Item Definition",
+
+    "item.mymod.my_block": "My Block",
+    "block.mymod.my_block": "My Block",
+
+    "item.mymod.my_block_def": "My Block Definition",
+    "block.mymod.my_block_def": "My Block Definition"
+}

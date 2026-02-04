@@ -1,0 +1,7 @@
+{
+    "variant": {
+        "": {
+            "model": "mymod:block/my_block"
+        }
+    }
+}
